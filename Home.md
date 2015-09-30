@@ -4,6 +4,8 @@ Das neue Holarse. Und hier der Technologiestack:
 * [Ruby On Rails](http://rubyonrails.org/)
 * [MiniTest](http://ruby-doc.org/stdlib-2.0.0/libdoc/minitest/rdoc/MiniTest.html) als Testframework
 * [memcached](http://memcached.org/) als Cache-Server
+* [nginx](http://nginx.org/) als Asset-Webserver
+* [puma](http://puma.io/) als Application-Server
 * [Github](https://github.com) als DVCS
 * [Travis CI](https://travis-ci.org/) als Continuous Integration
 * [Code Climate](https://codeclimate.com/) zur Qualitätsanalyse
